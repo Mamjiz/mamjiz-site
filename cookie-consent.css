@@ -1,0 +1,14 @@
+/* Gestion des cookies Mamjiz — composant commun */
+.mamjiz-cookie-banner[hidden],.mamjiz-cookie-control[hidden],.mamjiz-form-consent[hidden],.ml-embedded[hidden]{display:none!important}
+.mamjiz-cookie-banner{position:fixed;z-index:10000;bottom:max(14px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);width:min(650px,calc(100% - 28px));max-height:calc(100dvh - 28px);overflow:auto;padding:21px 23px;background:#fffdfb;color:#4b3b31;border:1px solid #d3c3b2;border-radius:20px;box-shadow:0 12px 45px #4b3b3130;font:14px/1.6 Montserrat,system-ui,sans-serif;text-align:left;box-sizing:border-box}
+.mamjiz-cookie-banner h2{color:#5a3e2b;font:400 25px/1.2 'Abril Fatface',Georgia,serif;margin:0 0 8px;letter-spacing:normal;text-transform:none}
+.mamjiz-cookie-banner p{margin:0 0 12px;font:inherit;color:inherit}
+.mamjiz-cookie-banner a,.mamjiz-form-alternative a{color:#5a3e2b;text-decoration:underline;text-underline-offset:3px}
+.mamjiz-cookie-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.mamjiz-cookie-actions button{appearance:none;box-sizing:border-box;cursor:pointer;min-height:44px;border:1px solid #5a3e2b;border-radius:30px;background:#5a3e2b;color:#fffdfb;font:600 13px/1.4 Montserrat,system-ui,sans-serif;padding:12px 10px;text-align:center}
+.mamjiz-cookie-actions button:hover{background:#74533f;border-color:#74533f}
+.mamjiz-cookie-control{appearance:none;background:none;border:0;padding:0;color:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer;font:inherit}
+.mamjiz-cookie-banner :focus-visible,.mamjiz-cookie-control:focus-visible{outline:3px solid #a65346;outline-offset:3px}
+.mamjiz-form-consent{padding:10px 0;color:#5a3e2b;font-size:13px}
+.mamjiz-form-alternative{font-size:12px;margin:12px auto!important}
+@media(max-width:420px){.mamjiz-cookie-banner{padding:17px 16px}.mamjiz-cookie-banner h2{font-size:23px}.mamjiz-cookie-banner p{font-size:13px}.mamjiz-cookie-actions{gap:8px}}
